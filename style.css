@@ -1,4 +1,3 @@
-/* Reset e base */
 *,
 *::before,
 *::after {
@@ -30,7 +29,6 @@ body {
   line-height: 1.45;
 }
 
-/* Estrutura principal em duas colunas */
 .pagina {
   display: grid;
   grid-template-columns: minmax(360px, 52%) 1fr;
@@ -41,7 +39,6 @@ body {
   background-color: var(--bg-form);
 }
 
-/* Coluna esquerda: formulário */
 .formulario {
   background-color: var(--bg-form);
   padding: 40px 48px;
@@ -75,7 +72,6 @@ body {
   margin-bottom: 16px;
 }
 
-/* Campos do formulário */
 .campo {
   display: flex;
   flex-direction: column;
@@ -114,7 +110,6 @@ body {
   box-shadow: 0 0 0 2px rgba(24, 41, 180, 0.12);
 }
 
-/* Estado de erro (adicione a classe .erro ou .invalido no input/select via JS) */
 .campo input.erro,
 .campo input.invalido,
 .campo select.erro,
@@ -136,7 +131,6 @@ body {
   min-height: 0;
 }
 
-/* Checkbox de termos */
 .termos {
   display: flex;
   align-items: flex-start;
@@ -214,7 +208,6 @@ body {
   border-color: var(--accent-orange-hover);
 }
 
-/* Coluna direita: ilustração e logo */
 .imagem {
   background-color: var(--bg-aside);
   display: flex;
@@ -242,7 +235,6 @@ body {
   margin-top: 16px;
 }
 
-/* Responsividade */
 @media (max-width: 860px) {
   .pagina {
     grid-template-columns: 1fr;
