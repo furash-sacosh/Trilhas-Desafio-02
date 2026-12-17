@@ -18,6 +18,17 @@ Projeto desenvolvido durante o Programa Trilhas, como parte do Desafio 2. O obje
 - Verificação da data de nascimento.
 - Exibição de mensagens de erro quando as informações são inválidas.
 
+## Como executar
+
+1. Clone este repositório:
+
+   ```bash
+   git clone LINK_DO_REPOSITORIO
+   ```
+
+2. Abra a pasta do projeto.
+3. Abra o arquivo `index.html` no navegador.
+
 ## Desenvolvido durante o Programa Trilhas
 
 Projeto realizado em dupla, colocando em prática conhecimentos de HTML, CSS, JavaScript e GitHub.
